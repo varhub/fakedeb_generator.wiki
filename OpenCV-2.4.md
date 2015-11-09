@@ -1,5 +1,8 @@
 # Install
 
+> Refer to https://github.com/jayrambhia/Install-OpenCV
+
+
 ```
 wget http://sourceforge.net/projects/opencvlibrary/files/opencv-unix/2.4.11/opencv-2.4.11.zip/download
 ```
